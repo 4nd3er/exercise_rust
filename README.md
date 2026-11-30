@@ -78,10 +78,10 @@ Escribe el programa en `src/main.rs` y ejecútalo con `cargo run`. Para mantener
 - [✅] **22. Analizador de registros (Logs):** Desarrolla un programa que lea archivos .log y extraiga información relevante.
 - [ ] **23. Buscador avanzado de archivos:** Crea una herramienta de búsqueda de archivos desde la terminal.
 - [✅] **24. Detector de archivos duplicados:** Desarrolla un programa que identifique archivos duplicados dentro de un directorio.
-- [ ] **25. Sistema de inventario con genéricos:** Desarrolla un inventario que pueda almacenar diferentes tipos de productos.
-- [ ] **26. Sistema de biblioteca:** Crea un sistema para administrar una biblioteca.
-- [ ] **27. Implementa tu propio iterador:** Crea un iterador personalizado que genere números de Fibonacci.
-- [ ] **28. Procesamiento multihilo de archivos:** Desarrolla un programa que analice varios archivos simultáneamente.
+- [✅] **25. Sistema de inventario con genéricos:** Desarrolla un inventario que pueda almacenar diferentes tipos de productos.
+- [✅] **26. Sistema de biblioteca:** Crea un sistema para administrar una biblioteca.
+- [✅] **27. Implementa tu propio iterador:** Crea un iterador personalizado que genere números de Fibonacci.
+- [✅] **28. Procesamiento multihilo de archivos:** Desarrolla un programa que analice varios archivos simultáneamente.
 - [ ] **29. Servidor TCP:** Crea un servidor TCP que pueda recibir conexiones de varios clientes.
 - [ ] **30. Cliente de API asíncrono:** Desarrolla un programa que consulte varias APIs y procese las respuestas simultáneamente.
 - [ ] **31. Sistema de caché:** Implementa un sistema de caché en memoria.
