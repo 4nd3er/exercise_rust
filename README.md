@@ -82,7 +82,7 @@ Escribe el programa en `src/main.rs` y ejecútalo con `cargo run`. Para mantener
 - [✅] **26. Sistema de biblioteca:** Crea un sistema para administrar una biblioteca.
 - [✅] **27. Implementa tu propio iterador:** Crea un iterador personalizado que genere números de Fibonacci.
 - [✅] **28. Procesamiento multihilo de archivos:** Desarrolla un programa que analice varios archivos simultáneamente.
-- [ ] **29. Servidor TCP:** Crea un servidor TCP que pueda recibir conexiones de varios clientes.
+- [✅] **29. Servidor TCP:** Crea un servidor TCP que pueda recibir conexiones de varios clientes.
 - [ ] **30. Cliente de API asíncrono:** Desarrolla un programa que consulte varias APIs y procese las respuestas simultáneamente.
 - [ ] **31. Sistema de caché:** Implementa un sistema de caché en memoria.
 - [ ] **32. Analizador de expresiones matemáticas:** Construye una calculadora capaz de interpretar expresiones como: "(15 + 5) * 2 / (4 - 2)".
