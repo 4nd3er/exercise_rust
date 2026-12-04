@@ -1,8 +1,10 @@
 // * Lee un CSV con registros numéricos, calcula estadísticas básicas y genera un archivo de salida.
 use std::{error::Error};
-use std::fs::{File, OpenOptions};
+// use std::fs::{File, OpenOptions};
+use std::fs::File;
 use std::path::Path;
-use csv::{Reader, Writer, WriterBuilder};
+// use csv::{Reader, Writer, WriterBuilder};
+use csv::{Reader, WriterBuilder};
 
 fn read_csv<P: AsRef<Path>>(filename: P) -> Result<(), Box<dyn Error>> {
     let file = File::open(&filename)?;
